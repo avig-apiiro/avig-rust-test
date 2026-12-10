@@ -1,0 +1,9 @@
+[package]
+name = "avig-rust-tests"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ml-kem = { version = "0.3.7", features = ["getrandom"] }
+x25519-dalek = { version = "3.0.0", features = ["static_secrets", "getrandom"] }
+ring = "0.17.14"

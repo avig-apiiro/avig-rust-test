@@ -7,3 +7,10 @@ edition = "2021"
 ml-kem = { version = "0.3.7", features = ["getrandom"] }
 x25519-dalek = { version = "3.0.0", features = ["static_secrets", "getrandom"] }
 ring = "0.17.14"
+rsa = "0.9.10"
+aes-gcm = "0.10.3"
+aes = "0.8.4"
+des = "0.8.1"
+dsa = "0.6.3"
+sha2 = "0.10.9"
+rand = "0.8.5"

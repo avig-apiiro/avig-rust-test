@@ -14,3 +14,16 @@ des = "0.8.1"
 dsa = "0.6.3"
 sha2 = "0.10.9"
 rand = "0.8.5"
+rustls = "0.23"
+tokio-rustls = "0.24"
+openssl = "0.10.83"
+reqwest = { version = "0.13.5", features = ["native-tls"] }
+boring = { version = "5.7.2", optional = true }
+
+[features]
+# BoringSSL is built from source and needs cmake.
+boring = ["dep:boring"]
+
+[[example]]
+name = "tls_boring"
+required-features = ["boring"]
